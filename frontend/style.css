@@ -41,6 +41,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;curso
 .picked .say{opacity:0;visibility:hidden}
 .pin{position:absolute;left:0;top:0;padding:.4em .65em;border:0;border-radius:3px;font-size:.95rem;font-weight:600;line-height:1.1;white-space:nowrap;background:#fff;color:var(--navy);will-change:transform}
 .pin.selling{background:var(--sun);z-index:2}.pin::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:16px;background:inherit}
+.info .btn+.btn{margin-top:8px}
 .pin.sold{font-weight:500;font-size:.85rem;padding:.35em .55em}.pin.off,.stage:not(.ready) .pin{visibility:hidden}.pin:hover,.pin.on{z-index:3;box-shadow:0 0 0 3px var(--navy)}
 .pin.away::after{display:none}.pin.away .en::after{content:", 5.5 km south-east \2198"}.pin.away .gu::after{content:", 5.5 કિમી \2198"}
 .mark{position:absolute;left:0;top:0;padding:.3em .55em;border-radius:3px;background:#fff;color:var(--navy);font-size:.875rem;font-weight:600;line-height:1.1;white-space:nowrap;pointer-events:none}.mark.off,.stage3d:not(.ready) .mark{visibility:hidden}

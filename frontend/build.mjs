@@ -77,9 +77,11 @@ const visitForm = (p) => `
   <div class="done full" role="status" hidden></div>
 </form>`;
 
+const tour = (p, cls = 'btn') => p.tour ? `<a class="${cls}" href="${p.tour}" target="_blank" rel="noopener">${t('Explore in 3D', '3D માં જુઓ')}</a>` : '';
+
 /* ---------- home ---------- */
 const pins = P.map((p) => `<button type="button" class="pin ${p.status}" data-pin="${p.model}" data-go="${p.model}">${nm(p).replaceAll('Silvassa ', '').replaceAll('સિલવાસા ', '')}</button>`).join('');
-const info = P.map((p) => `<article class="info" data-info="${p.model}" hidden>${pic(p.gallery[0], '', '340px')}<div><h2>${nm(p)}</h2>${badge(p)}<p>${type(p)}, ${area(p)}<br>${loc(p)}</p><a class="btn" href="${p.slug}.html">${t('View project', 'પ્રોજેક્ટ જુઓ')}</a><button type="button" class="link" data-go="">${t('Back to the map', 'નકશા પર પાછા')}</button></div></article>`).join('');
+const info = P.map((p) => `<article class="info" data-info="${p.model}" hidden>${pic(p.gallery[0], '', '340px')}<div><h2>${nm(p)}</h2>${badge(p)}<p>${type(p)}, ${area(p)}<br>${loc(p)}</p><a class="btn" href="${p.slug}.html">${t('View project', 'પ્રોજેક્ટ જુઓ')}</a>${tour(p, 'btn ghost')}<button type="button" class="link" data-go="">${t('Back to the map', 'નકશા પર પાછા')}</button></div></article>`).join('');
 const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'RealEstateAgent', name: 'Silvassa Group', url: BASE, logo: `${BASE}/assets/img/logo.webp`, telephone: TEL, email: MAIL, areaServed: 'Surat, Gujarat', address: { '@type': 'PostalAddress', addressLocality: 'Surat', addressRegion: 'Gujarat', addressCountry: 'IN' }, openingHours: 'Mo-Su 09:30-18:30', sameAs: ['https://www.instagram.com/silvassa__group'] })}</script>\n`;
 const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'], cap = (n) => { const s = NUM[n] ?? String(n); return s[0].toUpperCase() + s.slice(1); };
 const home = head('Silvassa Group | 2 and 3 BHK flats and plots in Surat', `Silvassa Group builds 2 and 3 BHK flats and plots in Mota Varachha, Kosad and Saniya Hemad, Surat. ${cap(selling.length)} projects are selling now. Explore them in 3D.`, 'index.html', ld) + header('index.html') + `
@@ -175,7 +177,7 @@ for (const p of P) {
   <div class="title">
     ${badge(p)}<h1>${nm(p)}</h1><p class="lead"><span class="en">${p.overview}</span><span class="gu" lang="gu">${p.overviewGu.slice(0, 3).join('. ')}.</span></p>
     <dl class="facts">${facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
-    <p class="acts"><a class="btn" href="${wa(ask)}" target="_blank" rel="noopener">${ico.wa}${isSold ? t('Ask for similar homes', 'આવા બીજા ઘર વિશે પૂછો') : t('Ask on WhatsApp', 'WhatsApp પર પૂછો')}</a>${brochure}</p>
+    <p class="acts"><a class="btn" href="${wa(ask)}" target="_blank" rel="noopener">${ico.wa}${isSold ? t('Ask for similar homes', 'આવા બીજા ઘર વિશે પૂછો') : t('Ask on WhatsApp', 'WhatsApp પર પૂછો')}</a>${tour(p, 'btn ghost')}${brochure}</p>
   </div>
 </section>
 <section class="band gal"><div class="wrap"><h2>${t('Photos and renders', 'ફોટો અને રેન્ડર')}</h2></div>

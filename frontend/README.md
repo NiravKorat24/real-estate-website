@@ -13,6 +13,7 @@ To see it on your computer first, run `npx serve` in this folder. Opening the HT
 Edit `sites.json`, then run `node build.mjs`. This rewrites every page.
 - `status`: `selling` or `sold`
 - `rera`, `price`, `possession`: shown on the page once filled in
+- `tour`: address of the project's own 3D website. When filled in, the map and project page show an "Explore in 3D" button.
 - `plans`, `gallery`: image names from `images.json`. Each image needs its files in `assets/img` and an entry in `images.json`: widths in `w`, width divided by height in `r`.
 
 ## Files

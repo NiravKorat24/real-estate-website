@@ -53,7 +53,8 @@
     ],
     "brochure": "assets/brochures/silvassa-heaven-brochure.pdf",
     "video": "assets/video/heaven.mp4",
-    "poster": "poster-heaven"
+    "poster": "poster-heaven",
+    "tour": "https://silvassa-heaven.vercel.app/"
   },
   {
     "id": 7,
@@ -111,7 +112,8 @@
     ],
     "brochure": "",
     "video": "assets/video/sunlight.mp4",
-    "poster": "poster-sunlight"
+    "poster": "poster-sunlight",
+    "tour": ""
   },
   {
     "id": 8,
@@ -165,7 +167,8 @@
     "plans": [],
     "brochure": "",
     "video": "",
-    "poster": ""
+    "poster": "",
+    "tour": ""
   },
   {
     "id": 9,
@@ -211,7 +214,8 @@
     ],
     "brochure": "assets/brochures/silvassa-embro-park-1-brochure.pdf",
     "video": "assets/video/embro-park-1.mp4",
-    "poster": "embro-1"
+    "poster": "embro-1",
+    "tour": ""
   },
   {
     "id": 4,
@@ -272,7 +276,8 @@
     ],
     "brochure": "assets/brochures/silvassa-paradise-brochure.pdf",
     "video": "",
-    "poster": ""
+    "poster": "",
+    "tour": "https://silvassa-paradise.vercel.app/"
   },
   {
     "id": 1,
@@ -329,7 +334,8 @@
     ],
     "brochure": "assets/brochures/silvassa-hill-brochure.pdf",
     "video": "",
-    "poster": ""
+    "poster": "",
+    "tour": ""
   },
   {
     "id": 2,
@@ -385,7 +391,8 @@
     ],
     "brochure": "assets/brochures/silvassa-twin-tower-brochure.pdf",
     "video": "",
-    "poster": ""
+    "poster": "",
+    "tour": ""
   },
   {
     "id": 3,
@@ -436,7 +443,8 @@
     ],
     "brochure": "assets/brochures/silvassa-stone-brochure.pdf",
     "video": "",
-    "poster": ""
+    "poster": "",
+    "tour": ""
   },
   {
     "id": 5,
@@ -489,6 +497,7 @@
     ],
     "brochure": "assets/brochures/silvassa-bunglows-brochure.pdf",
     "video": "assets/video/bunglows.mp4",
-    "poster": "bunglows-2"
+    "poster": "bunglows-2",
+    "tour": ""
   }
 ]
