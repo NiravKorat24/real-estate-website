@@ -1,371 +1,307 @@
 [
   {
     "id": 6,
+    "slug": "silvassa-heaven",
+    "model": "heaven",
     "name": "Silvassa Heaven",
-    "size": "2 BHK",
-    "type": "Residential",
-    "areaSqFt": "1240",
-    "areaSqM": "115.19",
-    "status": "ongoing",
-    "location": "Outer Ring Road, Mota Varachha",
-    "address": "Silvassa Heaven,Gopin Gam Road, near the Abrama-Valak Bridge, Outer Ring Road, Mota Varachha, Surat",
-    "brochure": "assets/brochures/heaven-brochure.pdf",
+    "nameGu": "સિલવાસા હેવન",
+    "status": "selling",
+    "type": "2 BHK",
+    "area": "1,240 sq ft",
+    "areaSqm": "115 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa Heaven, Gopin Gam Road, near the Abrama-Valak Bridge, Outer Ring Road, Mota Varachha, Surat",
+    "mapQuery": "Silvassa Heaven, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "Three towers of 2 BHK flats just off the Outer Ring Road in Mota Varachha. The gated campus has double basement parking, lifts, wide internal roads, and round-the-clock water with generator backup. Schools, hospitals and markets are close by.",
+    "overviewGu": [
+      "ત્રણ આકર્ષક ટાવર સાથેનું પ્રીમિયમ 2 BHK રહેણાંક પ્રોજેક્ટ",
+      "રિંગ રોડ પર સ્થિત પ્રાઇમ લોકેશન",
+      "ડબલ બેસમેન્ટ પાર્કિંગ સાથે સુવિધાસભર કેમ્પસ",
+      "સ્માર્ટ અને હવામાં ભરપૂર લેઆઉટ પ્લાનિંગ",
+      "24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
+      "લિફ્ટ અને સુરક્ષા વ્યવસ્થા સાથે ગેટેડ કમ્યુનિટી",
+      "વિસ્તૃત આંતરિક રોડ અને સુવ્યવસ્થિત ઇન્ફ્રાસ્ટ્રક્ચર",
+      "શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
+      "પરિવાર માટે સુરક્ષિત અને શાંતિપૂર્ણ વાતાવરણ",
+      "લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    ],
     "amenities": [
       "Modern elevators",
       "Continuous water supply",
       "Generator backup",
       "Secure gated campus",
-      "Children play area",
+      "Children’s play area",
       "Double basement parking"
     ],
-    "highlights": [
-      "Premium 2 BHK residences",
-      "Three stylish residential towers",
-      "Smart and functional design",
-      "Safe family-friendly environment",
-      "Strong future appreciation"
-    ],
-    "connectivity": [
-      "outer Ring Road location",
-      "Quick access to highways",
-      "Near schools, malls and hospitals",
-      "Well-connected public transport"
-    ],
-    "floorPlans": [
-      "assets/silvassa-heaven-layout.jpeg",
-      "assets/silvassa-heaven-floorplan.jpeg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+Heaven,+surat&output=embed",
     "gallery": [
-      "assets/Silvassa_heaven004.jpg.jpeg",
-      "assets/Silvassa_heaven002b.jpg.jpeg",
-      "assets/Silvassa_heaven012a.jpg.jpeg",
-      "assets/Silvassa_heven001C.jpg.jpeg",
-      "assets/Silvassa_heaven008A.jpg.jpeg",
-      "assets/Silvassa_heaven009A.jpg.jpeg",
-      "assets/Silvassa_heaven010.jpg.jpeg",
-      "assets/Silvassa_heaven011a.jpg.jpeg"
+      "heaven-1",
+      "heaven-2",
+      "heaven-3",
+      "heaven-4",
+      "heaven-5",
+      "heaven-6",
+      "heaven-7"
     ],
-    "description": [
-      "▸ત્રણ આકર્ષક ટાવર સાથેનું પ્રીમિયમ 2 BHK રહેણાંક પ્રોજેક્ટ",
-      "▸રિંગ રોડ પર સ્થિત પ્રાઇમ લોકેશન",
-      "▸ડબલ બેસમેન્ટ પાર્કિંગ સાથે સુવિધાસભર કેમ્પસ",
-      "▸સ્માર્ટ અને હવામાં ભરપૂર લેઆઉટ પ્લાનિંગ",
-      "▸24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
-      "▸લિફ્ટ અને સુરક્ષા વ્યવસ્થા સાથે ગેટેડ કમ્યુનિટી",
-      "▸વિસ્તૃત આંતરિક રોડ અને સુવ્યવસ્થિત ઇન્ફ્રાસ્ટ્રક્ચર",
-      "▸શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
-      "▸પરિવાર માટે સુરક્ષિત અને શાંતિપૂર્ણ વાતાવરણ",
-      "▸લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    "plans": [
+      "plan-heaven-1",
+      "plan-heaven-2",
+      "plan-heaven-3"
     ],
-    "image": "assets/Silvassa_heven001C.jpg.jpeg",
-    "video": "assets/video/Heaven.mp4"
+    "brochure": "assets/brochures/silvassa-heaven-brochure.pdf",
+    "video": "assets/video/heaven.mp4",
+    "poster": "poster-heaven"
   },
   {
     "id": 7,
+    "slug": "silvassa-sunlight",
+    "model": "sunlight",
     "name": "Silvassa Sunlight",
-    "type": "Residential",
-    "size": "3 BHK",
-    "areaSqFt": "1780",
-    "areaSqM": "165.36",
-    "status": "ongoing",
-    "location": "Abrama Valak Bridge, Outer Ring Road",
+    "nameGu": "સિલવાસા સનલાઇટ",
+    "status": "selling",
+    "type": "3 BHK",
+    "area": "1,780 sq ft",
+    "areaSqm": "165 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
     "address": "Silvassa Sunlight, Gopin Gam Road, Near Abrama Valak Bridge, Outer Ring Road, Mota Varachha, Surat",
+    "mapQuery": "Silvassa Sunlight, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "A twin-tower project of 3 BHK flats near the Abrama-Valak bridge. Rooms are planned for daylight and cross-ventilation. The gated campus has CCTV, basement parking, a garden and a children’s play area.",
+    "overviewGu": [
+      "લક્ઝરી 3 BHK નિવાસ માટે રચાયેલ ટ્વિન ટાવર પ્રોજેક્ટ",
+      "શહેરના વિકસતા વિસ્તારમાં સ્થિત પ્રાઇમ લોકેશન",
+      "બે ભવ્ય અને આધુનિક આર્કિટેક્ચર સાથે આકર્ષક બિલ્ડિંગ",
+      "વિશાળ રૂમ્સ અને સ્માર્ટ લેઆઉટ સાથે આરામદાયક જીવન",
+      "પ્રાકૃતિક પ્રકાશ અને ઉત્તમ વેન્ટિલેશન માટે ખાસ આયોજન",
+      "પ્રીમિયમ ક્વોલિટી મટીરિયલ અને એલેગન્ટ ઇન્ટિરિયર ફિનિશિંગ",
+      "24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
+      "CCTV સાથે સુરક્ષિત ગેટેડ કેમ્પસ",
+      "બેસમેન્ટ પાર્કિંગ અને હાઇ-સ્પીડ લિફ્ટ સુવિધા",
+      "શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
+      "પરિવાર માટે શાંતિપૂર્ણ અને સુરક્ષિત વાતાવરણ",
+      "લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    ],
     "amenities": [
       "Grand entry gate",
       "Security cabin",
       "24/7 water supply",
       "CCTV system",
       "Reception & waiting area",
-      "Children play area",
+      "Children’s play area",
       "Landscaped garden",
       "Multipurpose garden",
       "Double basement parking",
       "Power backup"
     ],
-    "highlights": [
-      "Prime location",
-      "Clear title property",
-      "Elite lifestyle living",
-      "Good investment potential"
-    ],
-    "connectivity": [
-      "Near main road",
-      "Prime location",
-      "Excellent road connectivity",
-      "main attraction whole city",
-      "Public transport nearby"
-    ],
-    "floorPlans": [
-      "assets/silvassa-sunlight-floorplan.jpeg",
-      "assets/silvassa-sunlight-floorplan-A.jpeg",
-      "assets/silvassa-sunlight-floorplan-B.jpeg",
-      "assets/silvassa-sunlight-layout.jpeg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+Sunlight,+surat&output=embed",
     "gallery": [
-      "assets/silvassa-sunlight-front.jpeg",
-      "assets/silvassa-sunlight-main.jpeg"
+      "sunlight-1",
+      "sunlight-2"
     ],
-    "description": [
-      "▸લક્ઝરી 3 BHK નિવાસ માટે રચાયેલ ટ્વિન ટાવર પ્રોજેક્ટ",
-      "▸શહેરના વિકસતા વિસ્તારમાં સ્થિત પ્રાઇમ લોકેશન",
-      "▸બે ભવ્ય અને આધુનિક આર્કિટેક્ચર સાથે આકર્ષક બિલ્ડિંગ",
-      "▸વિશાળ રૂમ્સ અને સ્માર્ટ લેઆઉટ સાથે આરામદાયક જીવન",
-      "▸પ્રાકૃતિક પ્રકાશ અને ઉત્તમ વેન્ટિલેશન માટે ખાસ આયોજન",
-      "▸પ્રીમિયમ ક્વોલિટી મટીરિયલ અને એલેગન્ટ ઇન્ટિરિયર ફિનિશિંગ",
-      "▸24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
-      "▸CCTV સાથે સુરક્ષિત ગેટેડ કેમ્પસ",
-      "▸બેસમેન્ટ પાર્કિંગ અને હાઇ-સ્પીડ લિફ્ટ સુવિધા",
-      "▸શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
-      "▸પરિવાર માટે શાંતિપૂર્ણ અને સુરક્ષિત વાતાવરણ",
-      "▸લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    "plans": [
+      "plan-sunlight-1",
+      "plan-sunlight-2",
+      "plan-sunlight-3",
+      "plan-sunlight-4"
     ],
-    "image": "assets/silvassa-sunlight-main.jpeg",
-    "video": "assets/video/sunlight.mp4"
-  },
-  {
-    "id": 4,
-    "name": "Silvassa Paradise",
-    "type": "Residential",
-    "areaSqFt": "1725 - 1835",
-    "areaSqM": "160.25 - 170.47",
-    "status": "completed",
-    "address": "Silvassa Paradise,near Ayodhya trade centre,Outer Ring Road,Gopin gam, Mota Varachha, Surat",
-    "soldout": "yes",
-    "location": "Mota Varachha , Surat",
-    "size": "3 BHK",
-    "brochure": "assets/brochures/Silvassa Paradise Brochure.pdf",
-    "amenities": [
-      "2 Basement parking",
-      "Lift facility",
-      "Power backup",
-      "Landscap Garden",
-      "Security system",
-      "24/7 water supply"
-    ],
-    "highlights": [
-      "Premium 3 BHK apartments",
-      "Twin building project",
-      "Spacious layout",
-      "Clear title property",
-      "Good investment potential"
-    ],
-    "connectivity": [
-      "Prime location",
-      "Near main road",
-      "Close to schools and hospitals",
-      "Public transport nearby"
-    ],
-    "floorPlans": [
-      "assets/silvassa-hill-floorplan1.jpg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+paradise,+surat&output=embed",
-    "gallery": [
-      "assets/Silvassa_Paradise_8.jpeg",
-      "assets/Silvassa_Paradise.jpeg",
-      "assets/Silvassa_Paradise_1.jpeg",
-      "assets/Silvassa_Paradise_2.jpeg",
-      "assets/Silvassa_Paradise_3.jpeg",
-      "assets/Silvassa_Paradise_4.jpeg",
-      "assets/Silvassa_Paradise_5.jpeg",
-      "assets/Silvassa_Paradise_6.jpeg",
-      "assets/Silvassa_Paradise_7.jpeg",
-      "assets/Silvassa_Paradise_9.jpeg",
-      "assets/Silvassa_Paradise_isometric.jpeg"
-    ],
-    "description": [
-      "▸એલિટ 3 BHK નિવાસ માટે વિશેષ રીતે ડિઝાઇન કરાયેલ ટ્વિન ટાવર પ્રોજેક્ટ",
-      "▸બે ભવ્ય અને આકર્ષક બિલ્ડિંગ સાથે આધુનિક આર્કિટેક્ચર",
-      "▸વિશાળ લિવિંગ અને ડાઇનિંગ સ્પેસ સાથે ઉત્તમ વેન્ટિલેશન",
-      "▸પ્રત્યેક ફ્લેટમાં પ્રાકૃતિક પ્રકાશ અને ખુલ્લી હવા માટે સ્માર્ટ પ્લાનિંગ",
-      "▸હાઇ-ક્વોલિટી મટીરિયલ અને પ્રીમિયમ ઇન્ટિરિયર ફિનિશિંગ",
-      "▸24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
-      "▸મલ્ટી-લેવલ સુરક્ષા વ્યવસ્થા સાથે CCTV મોનિટરિંગ",
-      "▸બેસમેન્ટ અને ઓપન પાર્કિંગની સુવિધા",
-      "▸લિફ્ટ અને કોમન એરિયામાં આકર્ષક ડિઝાઇન",
-      "▸શાળા, હોસ્પિટલ, મોલ અને ટ્રાન્સપોર્ટ હબની નજીક પ્રાઇમ લોકેશન",
-      "▸શાંતિપૂર્ણ અને પરિવાર માટે અનુકૂળ વાતાવરણ",
-      "▸લાંબા ગાળાના રોકાણ અને ઊંચા રિટર્ન માટે ઉત્તમ તક"
-    ],
-    "image": "assets/Silvassa_Paradise_9.jpeg",
-    "video": ""
+    "brochure": "",
+    "video": "assets/video/sunlight.mp4",
+    "poster": "poster-sunlight"
   },
   {
     "id": 8,
+    "slug": "silvassa-meritto",
+    "model": "meritto",
     "name": "Silvassa Meritto",
-    "size": "3 BHK",
-    "type": "Residential",
-    "areaSqFt": "1750 & 1860",
-    "areaSqM": "162.58 & 172.79",
-    "status": "ongoing",
-    "location": "kosad , surat",
+    "nameGu": "સિલવાસા મેરિટો",
+    "status": "selling",
+    "type": "3 BHK",
+    "area": "1,750 and 1,860 sq ft",
+    "areaSqm": "163 and 173 sq m",
+    "location": "Kosad",
+    "locationGu": "કોસાડ",
     "address": "BL-207, Silvassa Meritto, Kosad, Surat, Gujarat, 394107",
+    "mapQuery": "Silvassa Meritto, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "Three towers of 3 BHK flats in Kosad, with double basement parking, a landscaped garden and a grand entrance lobby. The gated campus has CCTV and round-the-clock water and power backup.",
+    "overviewGu": [
+      "લક્ઝરી 3 BHK નિવાસ માટે રચાયેલ ત્રણ ટાવર પ્રોજેક્ટ",
+      "શહેરના પ્રાઇમ અને વિકાસશીલ વિસ્તારમાં સ્થિત",
+      "ત્રણ ભવ્ય અને આધુનિક આર્કિટેક્ચર સાથે આકર્ષક ટાવર્સ",
+      "વિશાળ રૂમ્સ અને સ્માર્ટ લેઆઉટ સાથે આરામદાયક જીવનશૈલી",
+      "પ્રાકૃતિક પ્રકાશ અને ઉત્તમ વેન્ટિલેશન માટે ખાસ આયોજન",
+      "પ્રીમિયમ ક્વોલિટી મટીરિયલ અને એલેગન્ટ ઇન્ટિરિયર ફિનિશિંગ",
+      "ડબલ બેસમેન્ટ પાર્કિંગ સાથે સુવિધાસભર કેમ્પસ",
+      "24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
+      "CCTV સાથે સુરક્ષિત ગેટેડ કમ્યુનિટી",
+      "શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
+      "પરિવાર માટે શાંતિપૂર્ણ અને સુરક્ષિત વાતાવરણ",
+      "લાંબા ગાળાના રોકાણ માટે ઉત્તમ વિકલ્પ"
+    ],
     "amenities": [
       "High-speed lift",
       "Basement parking",
-      "Landscap Garden",
-      "24/7 water & power backup",
+      "Landscaped garden",
+      "24/7 water and power backup",
       "CCTV security",
       "Grand entrance lobby"
     ],
-    "highlights": [
-      "Premium luxury residences",
-      "Peaceful environment",
-      "Prime location",
-      "High-end construction quality",
-      "Elite lifestyle living"
-    ],
-    "connectivity": [
-      "Excellent road connectivity",
-      "Close to top schools & hospitals",
-      "Public transport nearby",
-      "Near shopping & city hubs"
-    ],
-    "floorPlans": [
-      "assets/silvassa-hill-floorplan1.jpg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+Meritto,+surat&output=embed",
     "gallery": [
-      "assets/merrito-5.jpeg",
-      "assets/merrito-6.jpeg",
-      "assets/merrito-4.jpeg",
-      "assets/merrito-7.jpeg",
-      "assets/merrito-3.jpeg",
-      "assets/merrito-1.jpg",
-      "assets/merrito-2.jpeg"
+      "meritto-1",
+      "meritto-2",
+      "meritto-3",
+      "meritto-4",
+      "meritto-5",
+      "meritto-6",
+      "meritto-7"
     ],
-    "description": [
-      "▸લક્ઝરી 3 BHK નિવાસ માટે રચાયેલ ત્રણ ટાવર પ્રોજેક્ટ",
-      "▸શહેરના પ્રાઇમ અને વિકાસશીલ વિસ્તારમાં સ્થિત",
-      "▸ત્રણ ભવ્ય અને આધુનિક આર્કિટેક્ચર સાથે આકર્ષક ટાવર્સ",
-      "▸વિશાળ રૂમ્સ અને સ્માર્ટ લેઆઉટ સાથે આરામદાયક જીવનશૈલી",
-      "▸પ્રાકૃતિક પ્રકાશ અને ઉત્તમ વેન્ટિલેશન માટે ખાસ આયોજન",
-      "▸પ્રીમિયમ ક્વોલિટી મટીરિયલ અને એલેગન્ટ ઇન્ટિરિયર ફિનિશિંગ",
-      "▸ડબલ બેસમેન્ટ પાર્કિંગ સાથે સુવિધાસભર કેમ્પસ",
-      "▸24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
-      "▸CCTV સાથે સુરક્ષિત ગેટેડ કમ્યુનિટી",
-      "▸શાળા, હોસ્પિટલ અને માર્કેટની નજીક સુવિધાજનક સ્થાન",
-      "▸પરિવાર માટે શાંતિપૂર્ણ અને સુરક્ષિત વાતાવરણ",
-      "▸લાંબા ગાળાના રોકાણ માટે ઉત્તમ વિકલ્પ"
-    ],
-    "image": "assets/merrito-6.jpeg",
-    "video": ""
-  },
-  {
-    "id": 5,
-    "name": "Silvassa Bunglows",
-    "size": " 924 & 1008 var",
-    "type": "Residential",
-    "plotSize": "22*42 & 24*42",
-    "areaSqFt": "924 & 1008",
-    "areaSqM": "85.84 & 93.64",
-    "status": "completed",
-    "soldout": "yes",
-    "location": "Mota Varachha, Surat",
-    "address": "Silvassa Bunglows,Near Aspire Public school,Mota Varachha, Surat, Gujarat ",
-    "brochure": "assets/brochures/Silvasa Bunglows Brochure.pdf",
-    "amenities": [
-      "Gated community",
-      "24/7 water supply",
-      "Children play area",
-      "Internal roads",
-      "Street lights",
-      "CCTV security",
-      "Parking space"
-    ],
-    "highlights": [
-      "Prime location",
-      "68 Family society",
-      "Clear title property",
-      "Good investment option",
-      "Peaceful environment"
-    ],
-    "connectivity": [
-      "Near main road",
-      "Close to schools and hospitals",
-      "Public transport available"
-    ],
-    "floorPlans": [
-      "assets/silvassa-hill-floorplan1.jpg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+Bunglows,+surat&output=embed",
-    "gallery": [],
-    "description": [
-      "▸ વિશાળ અને સુવ્યવસ્થિત રેસિડેન્શિયલ પ્લોટ્સ સાથેનું પ્રીમિયમ પ્લોટિંગ પ્રોજેક્ટ",
-      "▸ તમારા સપનાનું ઘર તમારા ડિઝાઇન મુજબ બનાવવા માટે સંપૂર્ણ સ્વતંત્રતા",
-      "▸ ગેટેડ કમ્યુનિટી સાથે સુરક્ષિત અને આયોજનબદ્ધ લેઆઉટ",
-      "▸ વિસ્તૃત આંતરિક રોડ અને સુગમ એન્ટ્રી-એક્સિટ સુવિધા",
-      "▸ 24/7 પાણી અને વીજળી માટે જરૂરી ઇન્ફ્રાસ્ટ્રક્ચર ઉપલબ્ધ",
-      "▸ સુવ્યવસ્થિત ડ્રેનેજ અને સ્ટ્રીટ લાઇટિંગ સિસ્ટમ",
-      "▸ શાંત, હરિયાળું અને પ્રદૂષણમુક્ત વાતાવરણ",
-      "▸ બાળકો માટે ઓપન સ્પેસ અને ગાર્ડન વિસ્તાર",
-      "▸ શાળા, હોસ્પિટલ, માર્કેટ અને ટ્રાન્સપોર્ટ હબની નજીક પ્રાઇમ લોકેશન",
-      "▸ ભવિષ્યમાં ઝડપી વિકાસ માટે ઉત્તમ રોડ કનેક્ટિવિટી",
-      "▸ રોકાણ માટે ઊંચી વૃદ્ધિ સંભાવના અને મજબૂત રિટર્ન",
-      "▸ પરિવાર માટે સુરક્ષિત અને લાંબા ગાળાના નિવાસ માટે આદર્શ પસંદગી"
-    ],
-    "image": "assets/hero.jpeg",
-    "video": "assets/video/Bunglow.mp4"
+    "plans": [],
+    "brochure": "",
+    "video": "",
+    "poster": ""
   },
   {
     "id": 9,
+    "slug": "silvassa-embro-park-1",
+    "model": "embro",
     "name": "Silvassa Embro Park 1",
-    "type": "commercial",
-    "size": " sq ft",
-    "status": "ongoing",
-    "location": "Saniya Hemad,surat",
-    "address": "6W35+9C, Saniya Hemad,surat",
+    "nameGu": "સિલવાસા એમ્બ્રો પાર્ક 1",
+    "status": "selling",
+    "type": "Industrial plots",
+    "area": "16 plots",
+    "areaSqm": null,
+    "location": "Saniya Hemad",
+    "locationGu": "સણિયા હેમાદ",
+    "address": "6W35+9C, Saniya Hemad, Surat",
+    "mapQuery": "Silvassa Embro Park 1, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "An industrial park of 16 open plots in Saniya Hemad, planned for embroidery and garment businesses. Roads on both sides give large vehicles an easy way in and out, with drainage and power in place.",
+    "overviewGu": [
+      "એમ્બ્રોઇડરી અને ગાર્મેન્ટ ઉદ્યોગ માટે આધુનિક સુવિધાઓ સાથે વિકસિત ઇન્ડસ્ટ્રિયલ પાર્ક",
+      "24/7 વીજળી અને પાણીની વ્યવસ્થા",
+      "હાઇ-સીલિંગ વર્કસ્પેસ અને ઉત્તમ વેન્ટિલેશન વ્યવસ્થા",
+      "મોટા વાહનો માટે સરળ એન્ટ્રી-એક્સિટ સુવિધા",
+      "ઉદ્યોગ માટે સતત અને વિશ્વસનીય વીજ પુરવઠો",
+      "રૉ મટીરિયલ અને તૈયાર માલ માટે અલગ સ્ટોરેજ ઝોન",
+      "ફાયર સેફ્ટી સિસ્ટમ સાથે સુરક્ષિત ઇન્ફ્રાસ્ટ્રક્ચર",
+      "સુવ્યવસ્થિત આંતરિક રોડ અને ડ્રેનેજ સિસ્ટમ",
+      "બિઝનેસ એક્સપાન્શન માટે અનુકૂળ લેઆઉટ પ્લાનિંગ",
+      "કર્મચારીઓ માટે આરામદાયક સુવિધાઓ અને સગવડો",
+      "લાંબા ગાળાના ઔદ્યોગિક રોકાણ માટે વિશ્વસનીય વિકલ્પ"
+    ],
     "amenities": [
-      "Power Backup",
-      "Parking Area",
-      "Security System"
+      "Power backup",
+      "Parking area",
+      "Security system"
     ],
-    "highlights": [
-      "16  open plots",
-      "Prime location",
-      "Clear title property",
-      "Good investment potential"
+    "gallery": [
+      "embro-1"
     ],
-    "connectivity": [
-      "Near main road",
-      "main attraction whole city",
-      "Public transport nearby"
+    "plans": [
+      "plan-embro-1"
     ],
-    "floorPlans": [
-      "assets/SILVASSA EMBRO PARK-plan.jpg"
+    "brochure": "assets/brochures/silvassa-embro-park-1-brochure.pdf",
+    "video": "assets/video/embro-park-1.mp4",
+    "poster": "embro-1"
+  },
+  {
+    "id": 4,
+    "slug": "silvassa-paradise",
+    "model": "paradise",
+    "name": "Silvassa Paradise",
+    "nameGu": "સિલવાસા પેરેડાઇઝ",
+    "status": "sold",
+    "type": "3 BHK",
+    "area": "1,725 to 1,835 sq ft",
+    "areaSqm": "160 to 170 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa Paradise, near Ayodhya trade centre, Outer Ring Road, Gopin gam, Mota Varachha, Surat",
+    "mapQuery": "Silvassa Paradise, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "A twin-tower project of 3 BHK flats near the Outer Ring Road, built around a central garden. Homes have large living and dining spaces and planning that brings in natural light and air.",
+    "overviewGu": [
+      "એલિટ 3 BHK નિવાસ માટે વિશેષ રીતે ડિઝાઇન કરાયેલ ટ્વિન ટાવર પ્રોજેક્ટ",
+      "બે ભવ્ય અને આકર્ષક બિલ્ડિંગ સાથે આધુનિક આર્કિટેક્ચર",
+      "વિશાળ લિવિંગ અને ડાઇનિંગ સ્પેસ સાથે ઉત્તમ વેન્ટિલેશન",
+      "પ્રત્યેક ફ્લેટમાં પ્રાકૃતિક પ્રકાશ અને ખુલ્લી હવા માટે સ્માર્ટ પ્લાનિંગ",
+      "હાઇ-ક્વોલિટી મટીરિયલ અને પ્રીમિયમ ઇન્ટિરિયર ફિનિશિંગ",
+      "24/7 પાણી અને વિશ્વસનીય વીજ પુરવઠો",
+      "મલ્ટી-લેવલ સુરક્ષા વ્યવસ્થા સાથે CCTV મોનિટરિંગ",
+      "બેસમેન્ટ અને ઓપન પાર્કિંગની સુવિધા",
+      "લિફ્ટ અને કોમન એરિયામાં આકર્ષક ડિઝાઇન",
+      "શાળા, હોસ્પિટલ, મોલ અને ટ્રાન્સપોર્ટ હબની નજીક પ્રાઇમ લોકેશન",
+      "શાંતિપૂર્ણ અને પરિવાર માટે અનુકૂળ વાતાવરણ",
+      "લાંબા ગાળાના રોકાણ અને ઊંચા રિટર્ન માટે ઉત્તમ તક"
     ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+EmbroPark+1,+surat&output=embed",
-    "brochure": "assets/brochures/SILVASSA EMBRO PARK.pdf",
-    "gallery": [],
-    "description": [
-      "▸એમ્બ્રોઇડરી અને ગાર્મેન્ટ ઉદ્યોગ માટે આધુનિક સુવિધાઓ સાથે વિકસિત ઇન્ડસ્ટ્રિયલ પાર્ક",
-      "▸24/7 વીજળી અને પાણીની વ્યવસ્થા",
-      "▸હાઇ-સીલિંગ વર્કસ્પેસ અને ઉત્તમ વેન્ટિલેશન વ્યવસ્થા",
-      "▸મોટા વાહનો માટે સરળ એન્ટ્રી-એક્સિટ સુવિધા",
-      "▸ઉદ્યોગ માટે સતત અને વિશ્વસનીય વીજ પુરવઠો",
-      "▸રૉ મટીરિયલ અને તૈયાર માલ માટે અલગ સ્ટોરેજ ઝોન",
-      "▸ફાયર સેફ્ટી સિસ્ટમ સાથે સુરક્ષિત ઇન્ફ્રાસ્ટ્રક્ચર",
-      "▸સુવ્યવસ્થિત આંતરિક રોડ અને ડ્રેનેજ સિસ્ટમ",
-      "▸બિઝનેસ એક્સપાન્શન માટે અનુકૂળ લેઆઉટ પ્લાનિંગ",
-      "▸કર્મચારીઓ માટે આરામદાયક સુવિધાઓ અને સગવડો",
-      "▸લાંબા ગાળાના ઔદ્યોગિક રોકાણ માટે વિશ્વસનીય વિકલ્પ"
+    "amenities": [
+      "2 basement parking",
+      "Lift facility",
+      "Power backup",
+      "Landscaped garden",
+      "Security system",
+      "24/7 water supply"
     ],
-    "image": "assets/hero.jpeg",
-    "video": "assets/video/Embropark.mp4"
+    "gallery": [
+      "paradise-1",
+      "paradise-2",
+      "paradise-3",
+      "paradise-4",
+      "paradise-5",
+      "paradise-6",
+      "paradise-7",
+      "paradise-8",
+      "paradise-9",
+      "paradise-10"
+    ],
+    "plans": [
+      "plan-paradise-1",
+      "plan-paradise-2",
+      "plan-paradise-3"
+    ],
+    "brochure": "assets/brochures/silvassa-paradise-brochure.pdf",
+    "video": "",
+    "poster": ""
   },
   {
     "id": 1,
+    "slug": "silvassa-hill",
+    "model": "hill",
     "name": "Silvassa Hill",
-    "size": "3 BHK",
-    "areaSqFt": "2045",
-    "areaSqM": "190.98",
-    "status": "completed",
-    "type": "Residential",
-    "soldout": "yes",
-    "location": "Mota Varachha , Surat",
-    "address": "Silavasa hill, Sarjan Rd, Mota Varachha, Surat, Gujarat 394101",
-    "brochure": "assets/brochures/Silvassa Hill broucher.pdf",
+    "nameGu": "સિલવાસા હિલ",
+    "status": "sold",
+    "type": "3 BHK",
+    "area": "2,045 sq ft",
+    "areaSqm": "191 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa hill, Sarjan Rd, Mota Varachha, Surat, Gujarat 394101",
+    "mapQuery": "Silvassa Hill, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "A single tower of 3 BHK flats and penthouses with open city views, a banquet hall and reserved parking.",
+    "overviewGu": [
+      "પ્રીમિયમ રહેણાંક પ્રોજેક્ટ, જે આધુનિક અને આરામદાયક જીવન માટે રચાયેલ છે",
+      "ઉત્કૃષ્ટ રોડ કનેક્ટિવિટી અને આવશ્યક સુવિધાઓ સાથે વ્યૂહાત્મક સ્થાન પર આવેલ છે",
+      "વિચારપૂર્વક આયોજન કરાયેલ લેઆઉટ સાથેનું એક અનોખું આઇકોનિક બિલ્ડિંગ",
+      "પેનોરામિક શહેરના દૃશ્યો સાથે વિશેષ પેન્ટહાઉસ યુનિટ્સ ઉપલબ્ધ",
+      "24/7 પાણીની સુવિધા અને સમર્પિત પાર્કિંગ વ્યવસ્થા",
+      "શાંતિપૂર્ણ વાતાવરણ, પરિવાર માટે અને લાંબા ગાળાના રોકાણ માટે આદર્શ",
+      "ઉચ્ચ ગુણવત્તાવાળા નિર્માણ ધોરણો અને આકર્ષક બાહ્ય ડિઝાઇન",
+      "શાળા, હોસ્પિટલ, શોપિંગ સેન્ટર અને પરિવહન સુવિધાઓની નજીક સ્થિત."
+    ],
     "amenities": [
       "Banquet hall for functions",
       "Exclusive penthouses",
@@ -375,164 +311,184 @@
       "Reserved parking",
       "24/7 security"
     ],
-    "highlights": [
-      "Luxury 3 BHK homes",
-      "Iconic single tower",
-      "Premium lifestyle",
-      "Panoramic penthouse views"
-    ],
-    "connectivity": [
-      "Prime location",
-      "Near main road",
-      "Close to schools and hospitals"
-    ],
-    "floorPlans": [
-      "assets/silvassa-hill-floorplan1.jpg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=SilvassaHill,+surat&output=embed",
     "gallery": [
-      "assets/silvassa-hill-1.jpeg",
-      "assets/Silvassa-hill-front.jpeg",
-      "assets/silvassa-hill-2.jpeg",
-      "assets/silvassa-hill-3.jpeg",
-      "assets/silvassa-hill-4.jpeg",
-      "assets/silvassa-hill-5.jpeg",
-      "assets/silvassa-hill-6.jpeg",
-      "assets/silvassa-hill-7.jpeg",
-      "assets/silvassa-hill-8.jpeg",
-      "assets/silvassa-hill-9.jpeg"
+      "hill-1",
+      "hill-2",
+      "hill-3",
+      "hill-4",
+      "hill-5",
+      "hill-6",
+      "hill-7",
+      "hill-8",
+      "hill-9",
+      "hill-10"
     ],
-    "description": [
-      "▸પ્રીમિયમ રહેણાંક પ્રોજેક્ટ, જે આધુનિક અને આરામદાયક જીવન માટે રચાયેલ છે",
-      "▸ઉત્કૃષ્ટ રોડ કનેક્ટિવિટી અને આવશ્યક સુવિધાઓ સાથે વ્યૂહાત્મક સ્થાન પર આવેલ છે",
-      "▸વિચારપૂર્વક આયોજન કરાયેલ લેઆઉટ સાથેનું એક અનોખું આઇકોનિક બિલ્ડિંગ",
-      "▸પેનોરામિક શહેરના દૃશ્યો સાથે વિશેષ પેન્ટહાઉસ યુનિટ્સ ઉપલબ્ધ",
-      "▸24/7 પાણીની સુવિધા અને સમર્પિત પાર્કિંગ વ્યવસ્થા",
-      "▸શાંતિપૂર્ણ વાતાવરણ, પરિવાર માટે અને લાંબા ગાળાના રોકાણ માટે આદર્શ",
-      "▸ઉચ્ચ ગુણવત્તાવાળા નિર્માણ ધોરણો અને આકર્ષક બાહ્ય ડિઝાઇન",
-      "▸શાળા, હોસ્પિટલ, શોપિંગ સેન્ટર અને પરિવહન સુવિધાઓની નજીક સ્થિત."
+    "plans": [
+      "plan-hill-1",
+      "plan-hill-2"
     ],
-    "image": "assets/silvassa-hill-1.jpeg",
-    "video": ""
+    "brochure": "assets/brochures/silvassa-hill-brochure.pdf",
+    "video": "",
+    "poster": ""
   },
   {
     "id": 2,
+    "slug": "silvassa-twin-tower",
+    "model": "twin",
     "name": "Silvassa Twin Tower",
-    "size": "2 BHK",
-    "areaSqFt": "1112",
-    "areaSqM": "103.3",
-    "soldout": "yes",
-    "type": "Residential with Shops",
-    "status": "completed",
-    "location": "Mota Varachha , Surat",
-    "address": "Silvassa Twin Tower ,Aspire Road, Nr. Sumeru Sky, Mota Varachha, Mota Varachha, Surat, Gujarat 394101",
-    "brochure": "assets/brochures/Silvassa twin brochure.pdf",
+    "nameGu": "સિલવાસા ટ્વીન ટાવર",
+    "status": "sold",
+    "type": "2 BHK",
+    "area": "1,112 sq ft",
+    "areaSqm": "103 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa Twin Tower, Aspire Road, Nr. Sumeru Sky, Mota Varachha, Surat, Gujarat 394101",
+    "mapQuery": "Silvassa Twin Tower, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "Two buildings of 2 BHK flats above ground-floor shops on Aspire Road, with double basement parking and a landscaped garden.",
+    "overviewGu": [
+      "આધુનિક 2 BHK પ્રીમિયમ ફ્લેટ્સ સાથે આરામદાયક જીવનશૈલી",
+      "ગ્રાઉન્ડ ફ્લોર પર કોમર્શિયલ શોપ્સ સાથે રહેણાંક અને વ્યવસાયનું સંયોજન",
+      "વિશાળ અને હવામાં ભરપૂર લેઆઉટ સાથે સ્માર્ટ ડિઝાઇન",
+      "ઉત્કૃષ્ટ રોડ કનેક્ટિવિટી અને પ્રાઇમ લોકેશન",
+      "24/7 પાણીની સુવિધા અને સુરક્ષિત ગેટેડ કેમ્પસ",
+      "રહેવાસીઓ માટે સમર્પિત પાર્કિંગ સુવિધા",
+      "શાળા, હોસ્પિટલ અને માર્કેટની નજીક સ્થિત",
+      "રોકાણ અને રહેવા માટે એક ઉત્તમ તક"
+    ],
     "amenities": [
-      "Lift Facility",
-      "Double Basement Parking",
+      "Lift facility",
+      "Double basement parking",
       "Ground floor commercial shops",
-      "Power Backup",
-      "Parking Area",
-      "Security System",
-      "Senior Citizens Sitting",
-      "Landscap Garden"
-    ],
-    "highlights": [
-      "Modern 2 BHK apartments",
-      "Twin residential buildings",
-      "Shops within the same premises",
-      "Prime Ring Road location",
-      "Perfect for living and business convenience"
-    ],
-    "connectivity": [
-      "Near Ring Road for easy access",
-      "Close to daily need stores and markets",
-      "Schools and hospitals nearby",
-      "Good public transport connectivity"
-    ],
-    "floorPlans": [
-      "assets/silvassa_Twintower-plan1.jpeg",
-      "assets/silvassa_Twintower-plan2.jpeg",
-      "assets/silvassa_Twintower-plan3.jpeg"
+      "Power backup",
+      "Parking area",
+      "Security system",
+      "Senior citizens sitting",
+      "Landscaped garden"
     ],
     "gallery": [
-      "assets/cam_05.jpg",
-      "assets/Cam_024-.jpg",
-      "assets/cam_01_day.jpg",
-      "assets/Cam_01_Night.jpg",
-      "assets/Cam_06.jpg",
-      "assets/Cam_016.jpg",
-      "assets/Cam_033.jpg"
+      "twin-1",
+      "twin-2",
+      "twin-3",
+      "twin-4",
+      "twin-5",
+      "twin-6",
+      "twin-7"
     ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+Twin+Tower,+surat&output=embed",
-    "description": [
-      "▸આધુનિક 2 BHK પ્રીમિયમ ફ્લેટ્સ સાથે આરામદાયક જીવનશૈલી",
-      "▸ગ્રાઉન્ડ ફ્લોર પર કોમર્શિયલ શોપ્સ સાથે રહેણાંક અને વ્યવસાયનું સંયોજન",
-      "▸વિશાળ અને હવામાં ભરપૂર લેઆઉટ સાથે સ્માર્ટ ડિઝાઇન",
-      "▸ઉત્કૃષ્ટ રોડ કનેક્ટિવિટી અને પ્રાઇમ લોકેશન",
-      "▸24/7 પાણીની સુવિધા અને સુરક્ષિત ગેટેડ કેમ્પસ",
-      "▸રહેવાસીઓ માટે સમર્પિત પાર્કિંગ સુવિધા",
-      "▸શાળા, હોસ્પિટલ અને માર્કેટની નજીક સ્થિત",
-      "▸રોકાણ અને રહેવા માટે એક ઉત્તમ તક"
+    "plans": [
+      "plan-twin-1",
+      "plan-twin-2",
+      "plan-twin-3"
     ],
-    "image": "assets/cam_05.jpg",
-    "video": ""
+    "brochure": "assets/brochures/silvassa-twin-tower-brochure.pdf",
+    "video": "",
+    "poster": ""
   },
   {
     "id": 3,
+    "slug": "silvassa-stone",
+    "model": "stone",
     "name": "Silvassa Stone",
-    "size": "3 BHK",
-    "areaSqFt": "1800",
-    "areaSqM": "167.22",
-    "status": "completed",
-    "location": "Mota Varachha , Surat",
-    "type": "Residential",
-    "soldout": "yes",
-    "address": "Silvassa Stone,Near Capital Lawns Cricket Ground,Aspire Road,Mota varachha, Surat",
-    "brochure": "assets/brochures/Silvassa Stone Brochure.pdf",
+    "nameGu": "સિલવાસા સ્ટોન",
+    "status": "sold",
+    "type": "3 BHK",
+    "area": "1,800 sq ft",
+    "areaSqm": "167 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa Stone, Near Capital Lawns Cricket Ground, Aspire Road, Mota Varachha, Surat",
+    "mapQuery": "Silvassa Stone, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "Two buildings of 3 BHK flats beside Aspire Road, with bright living areas, CCTV, dedicated parking and lifts.",
+    "overviewGu": [
+      "વિશાળ અને લક્ઝરી 3 BHK ફ્લેટ્સ સાથે પ્રીમિયમ જીવનશૈલી",
+      "બે આકર્ષક અને સુવ્યવસ્થિત બિલ્ડિંગ સાથેનું પ્રોજેક્ટ",
+      "વિશાળ લિવિંગ એરિયા અને નેચરલ લાઇટ સાથે સ્માર્ટ લેઆઉટ",
+      "ઉચ્ચ ગુણવત્તાવાળા બાંધકામ ધોરણો અને પ્રીમિયમ ફિનિશિંગ",
+      "24/7 પાણી અને વીજળીની સુવિધા",
+      "સુરક્ષિત ગેટેડ કેમ્પસ સાથે CCTV સર્વેલન્સ",
+      "રહેવાસીઓ માટે સમર્પિત પાર્કિંગ અને લિફ્ટ સુવિધા",
+      "શાળા, હોસ્પિટલ અને માર્કેટની નજીક પ્રાઇમ લોકેશન",
+      "પરિવાર માટે આદર્શ અને લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    ],
     "amenities": [
-      "Power Backup",
-      "high speed Lift Facility",
-      "Children play area",
-      "Security System",
-      "Attractive antance gate",
-      "Senior Citizens Sitting",
-      "Double Basement Parking"
+      "Power backup",
+      "High-speed lift facility",
+      "Children’s play area",
+      "Security system",
+      "Attractive entrance gate",
+      "Senior citizens sitting",
+      "Double basement parking"
     ],
-    "highlights": [
-      "Prime location",
-      "Clear title property",
-      "Spacious layout",
-      "Good investment potential",
-      "Pick up zone"
-    ],
-    "connectivity": [
-      "Near main road",
-      "main attraction whole city",
-      "Close to schools and hospitals",
-      "Public transport nearby"
-    ],
-    "floorPlans": [
-      "assets/silvassa-hill-floorplan1.jpg"
-    ],
-    "mapEmbed": "https://www.google.com/maps?q=Silvassa+stone,+surat&output=embed",
     "gallery": [
-      "assets/ston3.jpeg",
-      "assets/ston2.jpeg",
-      "assets/ston1.jpeg"
+      "stone-1",
+      "stone-2",
+      "stone-3"
     ],
-    "description": [
-      "▸વિશાળ અને લક્ઝરી 3 BHK ફ્લેટ્સ સાથે પ્રીમિયમ જીવનશૈલી",
-      "▸બે આકર્ષક અને સુવ્યવસ્થિત બિલ્ડિંગ સાથેનું પ્રોજેક્ટ",
-      "▸વિશાળ લિવિંગ એરિયા અને નેચરલ લાઇટ સાથે સ્માર્ટ લેઆઉટ",
-      "▸ઉચ્ચ ગુણવત્તાવાળા બાંધકામ ધોરણો અને પ્રીમિયમ ફિનિશિંગ",
-      "▸24/7 પાણી અને વીજળીની સુવિધા",
-      "▸સુરક્ષિત ગેટેડ કેમ્પસ સાથે CCTV સર્વેલન્સ",
-      "▸રહેવાસીઓ માટે સમર્પિત પાર્કિંગ અને લિફ્ટ સુવિધા",
-      "▸શાળા, હોસ્પિટલ અને માર્કેટની નજીક પ્રાઇમ લોકેશન",
-      "▸પરિવાર માટે આદર્શ અને લાંબા ગાળાના રોકાણ માટે ઉત્તમ તક"
+    "plans": [
+      "plan-stone-1",
+      "plan-stone-2"
     ],
-    "image": "assets/ston2.jpeg",
-    "video": ""
+    "brochure": "assets/brochures/silvassa-stone-brochure.pdf",
+    "video": "",
+    "poster": ""
+  },
+  {
+    "id": 5,
+    "slug": "silvassa-bunglows",
+    "model": "bunglows",
+    "name": "Silvassa Bunglows",
+    "nameGu": "સિલવાસા બંગ્લોઝ",
+    "status": "sold",
+    "type": "Residential plots",
+    "area": "924 and 1,008 sq ft",
+    "areaSqm": "86 and 94 sq m",
+    "location": "Mota Varachha",
+    "locationGu": "મોટા વરાછા",
+    "address": "Silvassa Bunglows, Near Aspire Public school, Mota Varachha, Surat, Gujarat",
+    "mapQuery": "Silvassa Bunglows, Surat",
+    "rera": "",
+    "possession": "",
+    "price": "",
+    "overview": "A gated community of residential plots where each family builds its own home, with internal roads, street lighting, drainage and open space for children.",
+    "overviewGu": [
+      "વિશાળ અને સુવ્યવસ્થિત રેસિડેન્શિયલ પ્લોટ્સ સાથેનું પ્રીમિયમ પ્લોટિંગ પ્રોજેક્ટ",
+      "તમારા સપનાનું ઘર તમારા ડિઝાઇન મુજબ બનાવવા માટે સંપૂર્ણ સ્વતંત્રતા",
+      "ગેટેડ કમ્યુનિટી સાથે સુરક્ષિત અને આયોજનબદ્ધ લેઆઉટ",
+      "વિસ્તૃત આંતરિક રોડ અને સુગમ એન્ટ્રી-એક્સિટ સુવિધા",
+      "24/7 પાણી અને વીજળી માટે જરૂરી ઇન્ફ્રાસ્ટ્રક્ચર ઉપલબ્ધ",
+      "સુવ્યવસ્થિત ડ્રેનેજ અને સ્ટ્રીટ લાઇટિંગ સિસ્ટમ",
+      "શાંત, હરિયાળું અને પ્રદૂષણમુક્ત વાતાવરણ",
+      "બાળકો માટે ઓપન સ્પેસ અને ગાર્ડન વિસ્તાર",
+      "શાળા, હોસ્પિટલ, માર્કેટ અને ટ્રાન્સપોર્ટ હબની નજીક પ્રાઇમ લોકેશન",
+      "ભવિષ્યમાં ઝડપી વિકાસ માટે ઉત્તમ રોડ કનેક્ટિવિટી",
+      "રોકાણ માટે ઊંચી વૃદ્ધિ સંભાવના અને મજબૂત રિટર્ન",
+      "પરિવાર માટે સુરક્ષિત અને લાંબા ગાળાના નિવાસ માટે આદર્શ પસંદગી"
+    ],
+    "amenities": [
+      "Gated community",
+      "24/7 water supply",
+      "Children’s play area",
+      "Internal roads",
+      "Street lights",
+      "CCTV security",
+      "Parking space"
+    ],
+    "gallery": [
+      "bunglows-2",
+      "bunglows-1",
+      "bunglows-3"
+    ],
+    "plans": [
+      "plan-bunglows-1"
+    ],
+    "brochure": "assets/brochures/silvassa-bunglows-brochure.pdf",
+    "video": "assets/video/bunglows.mp4",
+    "poster": "bunglows-2"
   }
 ]
